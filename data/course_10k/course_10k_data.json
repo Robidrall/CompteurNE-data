@@ -1,0 +1,160 @@
+{
+  "derniere_date": "2026-12-09",
+  "adherents_actuels": 184333,
+  "palier_depart_graphe": 30000,
+  "tranches_completes": [
+    {
+      "label": "10k → 20k",
+      "palier_bas": 10000,
+      "palier_haut": 20000,
+      "duree_jours": 164.25,
+      "date_debut": "2026-01-22",
+      "date_fin": "2026-07-05",
+      "adh_par_jour": 61
+    },
+    {
+      "label": "20k → 30k",
+      "palier_bas": 20000,
+      "palier_haut": 30000,
+      "duree_jours": 81.06,
+      "date_debut": "2026-07-05",
+      "date_fin": "2026-09-24",
+      "adh_par_jour": 123
+    },
+    {
+      "label": "30k → 40k",
+      "palier_bas": 30000,
+      "palier_haut": 40000,
+      "duree_jours": 11.94,
+      "date_debut": "2026-09-24",
+      "date_fin": "2026-10-06",
+      "adh_par_jour": 838
+    },
+    {
+      "label": "40k → 50k",
+      "palier_bas": 40000,
+      "palier_haut": 50000,
+      "duree_jours": 4.23,
+      "date_debut": "2026-10-06",
+      "date_fin": "2026-10-10",
+      "adh_par_jour": 2364
+    },
+    {
+      "label": "50k → 60k",
+      "palier_bas": 50000,
+      "palier_haut": 60000,
+      "duree_jours": 4.09,
+      "date_debut": "2026-10-10",
+      "date_fin": "2026-10-14",
+      "adh_par_jour": 2445
+    },
+    {
+      "label": "60k → 70k",
+      "palier_bas": 60000,
+      "palier_haut": 70000,
+      "duree_jours": 3.96,
+      "date_debut": "2026-10-14",
+      "date_fin": "2026-10-18",
+      "adh_par_jour": 2525
+    },
+    {
+      "label": "70k → 80k",
+      "palier_bas": 70000,
+      "palier_haut": 80000,
+      "duree_jours": 3.81,
+      "date_debut": "2026-10-18",
+      "date_fin": "2026-10-22",
+      "adh_par_jour": 2625
+    },
+    {
+      "label": "80k → 90k",
+      "palier_bas": 80000,
+      "palier_haut": 90000,
+      "duree_jours": 5.17,
+      "date_debut": "2026-10-22",
+      "date_fin": "2026-10-27",
+      "adh_par_jour": 1934
+    },
+    {
+      "label": "90k → 100k",
+      "palier_bas": 90000,
+      "palier_haut": 100000,
+      "duree_jours": 2.92,
+      "date_debut": "2026-10-27",
+      "date_fin": "2026-10-30",
+      "adh_par_jour": 3425
+    },
+    {
+      "label": "100k → 110k",
+      "palier_bas": 100000,
+      "palier_haut": 110000,
+      "duree_jours": 4.18,
+      "date_debut": "2026-10-30",
+      "date_fin": "2026-11-03",
+      "adh_par_jour": 2392
+    },
+    {
+      "label": "110k → 120k",
+      "palier_bas": 110000,
+      "palier_haut": 120000,
+      "duree_jours": 3.14,
+      "date_debut": "2026-11-03",
+      "date_fin": "2026-11-06",
+      "adh_par_jour": 3185
+    },
+    {
+      "label": "120k → 130k",
+      "palier_bas": 120000,
+      "palier_haut": 130000,
+      "duree_jours": 4.96,
+      "date_debut": "2026-11-06",
+      "date_fin": "2026-11-11",
+      "adh_par_jour": 2016
+    },
+    {
+      "label": "130k → 140k",
+      "palier_bas": 130000,
+      "palier_haut": 140000,
+      "duree_jours": 5.65,
+      "date_debut": "2026-11-11",
+      "date_fin": "2026-11-17",
+      "adh_par_jour": 1770
+    },
+    {
+      "label": "140k → 150k",
+      "palier_bas": 140000,
+      "palier_haut": 150000,
+      "duree_jours": 6.0,
+      "date_debut": "2026-11-17",
+      "date_fin": "2026-11-23",
+      "adh_par_jour": 1667
+    },
+    {
+      "label": "150k → 160k",
+      "palier_bas": 150000,
+      "palier_haut": 160000,
+      "duree_jours": 4.5,
+      "date_debut": "2026-11-23",
+      "date_fin": "2026-11-27",
+      "adh_par_jour": 2222
+    },
+    {
+      "label": "160k → 170k",
+      "palier_bas": 160000,
+      "palier_haut": 170000,
+      "duree_jours": 4.49,
+      "date_debut": "2026-11-27",
+      "date_fin": "2026-12-02",
+      "adh_par_jour": 2227
+    },
+    {
+      "label": "170k → 180k",
+      "palier_bas": 170000,
+      "palier_haut": 180000,
+      "duree_jours": 5.17,
+      "date_debut": "2026-12-02",
+      "date_fin": "2026-12-07",
+      "adh_par_jour": 1934
+    }
+  ]
+}
