@@ -1,0 +1,80 @@
+{
+  "d_debut": "1 janv. 2026",
+  "d_fin": "11 déc. 2026",
+  "v_debut": 9144,
+  "v_fin": 191539,
+  "gain_total": 182395,
+  "multiplicateur": 20.9,
+  "moy_jour": 529,
+  "min_par_adhesion": 2.7,
+  "mois_gains": [
+    1400,
+    519,
+    2205,
+    3373,
+    1598,
+    1232,
+    2135,
+    2776,
+    9217,
+    69382,
+    62251,
+    26307
+  ],
+  "meilleur_mois_nom": "OCT",
+  "meilleur_mois_gain": 69382,
+  "pct_t4": 86.6,
+  "jours_0_100k": 303,
+  "jours_100k_200k": null,
+  "date_100k": "31 oct. 2026",
+  "date_200k": "En cours",
+  "top3": [
+    {
+      "date": "28 oct. 2026",
+      "gain": 4376
+    },
+    {
+      "date": "11 déc. 2026",
+      "gain": 3722
+    },
+    {
+      "date": "5 nov. 2026",
+      "gain": 3655
+    }
+  ],
+  "max_streak_1000": 69,
+  "rec_1h": {
+    "fenetre_heures": 1,
+    "gain": 827,
+    "debut_utc": "2026-10-27T21:20:23Z",
+    "fin_utc": "2026-10-27T22:20:23Z",
+    "debut_paris": "2026-10-27T22:20:23.314000+01:00",
+    "fin_paris": "2026-10-27T23:20:23.314000+01:00",
+    "date_fr": "27 oct. 2026",
+    "plage_zulu": "21:20 Z → 22:20 Z",
+    "plage_paris": "22:20 → 23:20 CET",
+    "heure_fin_zulu": "22:20 Z",
+    "heure_fin_paris": "23:20 CET"
+  },
+  "rec_24h": {
+    "fenetre_heures": 24,
+    "gain": 4936,
+    "debut_utc": "2026-12-10T19:20:23Z",
+    "fin_utc": "2026-12-11T19:20:23Z",
+    "debut_paris": "2026-12-10T20:20:23.419000+01:00",
+    "fin_paris": "2026-12-11T20:20:23.419000+01:00",
+    "date_fr": "11 déc. 2026",
+    "plage_zulu": "19:20 Z → 19:20 Z",
+    "plage_paris": "20:20 → 20:20 CET",
+    "heure_fin_zulu": "19:20 Z",
+    "heure_fin_paris": "20:20 CET"
+  },
+  "pic_heatmap": {
+    "jour_idx": 2,
+    "jour": "Mercredi",
+    "jour_court": "MER",
+    "heure": 20,
+    "moyenne_h": 232
+  },
+  "stades_de_france": 2.4
+}

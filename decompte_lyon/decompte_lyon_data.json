@@ -1,0 +1,15 @@
+{
+  "maj_paris": "12/12/2026 à 11:20",
+  "adherents": 192102,
+  "objectif": 200000,
+  "reste": 7898,
+  "pct": 96.05,
+  "heures_int": 27,
+  "minutes_int": 39,
+  "requis_par_heure": 285.5,
+  "requis_par_min": 4.76,
+  "sec_par_adhesion": 13,
+  "cadence_actuelle_h": 137.4,
+  "projection_meeting": 195902,
+  "ratio_effort": 2.08
+}

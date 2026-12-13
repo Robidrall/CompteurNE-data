@@ -1,0 +1,58 @@
+{
+  "periode": "2026_CW49",
+  "debut": "2026-11-30",
+  "fin": "2026-12-06",
+  "total_nouvelles_adhesions": 14347,
+  "moyenne_jour": 2050,
+  "pic": {
+    "date": "2026-12-02",
+    "delta": 3004
+  },
+  "evolution_vs_semaine_prec_pct": -12.39,
+  "total_adherents_fin": 177814,
+  "croissance_semaine_pct": 8.78,
+  "jours": [
+    {
+      "date": "2026-11-30",
+      "jour_semaine": "Lun",
+      "adherents_total": 164919,
+      "nouvelles_adhesions": 1452
+    },
+    {
+      "date": "2026-12-01",
+      "jour_semaine": "Mar",
+      "adherents_total": 166792,
+      "nouvelles_adhesions": 1873
+    },
+    {
+      "date": "2026-12-02",
+      "jour_semaine": "Mer",
+      "adherents_total": 169796,
+      "nouvelles_adhesions": 3004
+    },
+    {
+      "date": "2026-12-03",
+      "jour_semaine": "Jeu",
+      "adherents_total": 172286,
+      "nouvelles_adhesions": 2490
+    },
+    {
+      "date": "2026-12-04",
+      "jour_semaine": "Ven",
+      "adherents_total": 174239,
+      "nouvelles_adhesions": 1953
+    },
+    {
+      "date": "2026-12-05",
+      "jour_semaine": "Sam",
+      "adherents_total": 175869,
+      "nouvelles_adhesions": 1630
+    },
+    {
+      "date": "2026-12-06",
+      "jour_semaine": "Dim",
+      "adherents_total": 177814,
+      "nouvelles_adhesions": 1945
+    }
+  ]
+}
