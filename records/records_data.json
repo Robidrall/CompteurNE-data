@@ -1,7 +1,7 @@
 {
-  "derniere_maj_utc": "2026-12-13T21:20:23Z",
-  "derniere_maj_paris": "2026-12-13T22:20:23.387000+01:00",
-  "adherents_actuels": 200863,
+  "derniere_maj_utc": "2026-12-13T22:20:23Z",
+  "derniere_maj_paris": "2026-12-13T23:20:23.427000+01:00",
+  "adherents_actuels": 201066,
   "records": {
     "1": {
       "fenetre_heures": 1,
@@ -33,31 +33,31 @@
     },
     "12": {
       "fenetre_heures": 12,
-      "gain": 6436,
-      "debut_utc": "2026-12-13T09:20:23Z",
-      "fin_utc": "2026-12-13T21:20:23Z",
-      "debut_paris": "2026-12-13T10:20:23.387000+01:00",
-      "fin_paris": "2026-12-13T22:20:23.387000+01:00",
+      "gain": 6453,
+      "debut_utc": "2026-12-13T10:20:23Z",
+      "fin_utc": "2026-12-13T22:20:23Z",
+      "debut_paris": "2026-12-13T11:20:23.427000+01:00",
+      "fin_paris": "2026-12-13T23:20:23.427000+01:00",
       "date_fr": "13 déc. 2026",
-      "plage_zulu": "09:20 Z → 21:20 Z",
-      "plage_paris": "10:20 → 22:20 CET",
-      "heure_fin_zulu": "21:20 Z",
-      "heure_fin_paris": "22:20 CET",
-      "last_alert_utc": "2026-12-13T19:35:23Z"
+      "plage_zulu": "10:20 Z → 22:20 Z",
+      "plage_paris": "11:20 → 23:20 CET",
+      "heure_fin_zulu": "22:20 Z",
+      "heure_fin_paris": "23:20 CET",
+      "last_alert_utc": "2026-12-13T22:20:23Z"
     },
     "24": {
       "fenetre_heures": 24,
-      "gain": 7000,
-      "debut_utc": "2026-12-12T21:20:23Z",
-      "fin_utc": "2026-12-13T21:20:23Z",
-      "debut_paris": "2026-12-12T22:20:23.387000+01:00",
-      "fin_paris": "2026-12-13T22:20:23.387000+01:00",
+      "gain": 7135,
+      "debut_utc": "2026-12-12T22:20:23Z",
+      "fin_utc": "2026-12-13T22:20:23Z",
+      "debut_paris": "2026-12-12T23:20:23.427000+01:00",
+      "fin_paris": "2026-12-13T23:20:23.427000+01:00",
       "date_fr": "13 déc. 2026",
-      "plage_zulu": "21:20 Z → 21:20 Z",
-      "plage_paris": "22:20 → 22:20 CET",
-      "heure_fin_zulu": "21:20 Z",
-      "heure_fin_paris": "22:20 CET",
-      "last_alert_utc": "2026-12-13T19:35:23Z"
+      "plage_zulu": "22:20 Z → 22:20 Z",
+      "plage_paris": "23:20 → 23:20 CET",
+      "heure_fin_zulu": "22:20 Z",
+      "heure_fin_paris": "23:20 CET",
+      "last_alert_utc": "2026-12-13T22:20:23Z"
     }
   }
 }
