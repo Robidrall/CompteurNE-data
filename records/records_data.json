@@ -1,21 +1,20 @@
 {
-  "derniere_maj_utc": "2026-12-14T13:20:23Z",
-  "derniere_maj_paris": "2026-12-14T14:20:23.319000+01:00",
-  "adherents_actuels": 202894,
+  "derniere_maj_utc": "2026-12-14T16:20:23Z",
+  "derniere_maj_paris": "2026-12-14T17:20:23.498000+01:00",
+  "adherents_actuels": 203379,
   "records": {
     "1": {
       "fenetre_heures": 1,
-      "gain": 1524,
-      "debut_utc": "2026-12-13T16:35:23Z",
-      "fin_utc": "2026-12-13T17:35:23Z",
-      "debut_paris": "2026-12-13T17:35:23.583000+01:00",
-      "fin_paris": "2026-12-13T18:35:23.583000+01:00",
+      "gain": 1721,
+      "debut_utc": "2026-12-13T16:20:23Z",
+      "fin_utc": "2026-12-13T17:20:23Z",
+      "debut_paris": "2026-12-13T17:20:23+01:00",
+      "fin_paris": "2026-12-13T18:20:23+01:00",
       "date_fr": "13 déc. 2026",
-      "plage_zulu": "16:35 Z → 17:35 Z",
-      "plage_paris": "17:35 → 18:35 CET",
-      "heure_fin_zulu": "17:35 Z",
-      "heure_fin_paris": "18:35 CET",
-      "last_alert_utc": "2026-12-13T17:35:23Z"
+      "plage_zulu": "16:20 Z → 17:20 Z",
+      "plage_paris": "17:20 → 18:20 CET",
+      "heure_fin_zulu": "17:20 Z",
+      "heure_fin_paris": "18:20 CET"
     },
     "6": {
       "fenetre_heures": 6,
@@ -28,8 +27,7 @@
       "plage_zulu": "14:05 Z → 20:05 Z",
       "plage_paris": "15:05 → 21:05 CET",
       "heure_fin_zulu": "20:05 Z",
-      "heure_fin_paris": "21:05 CET",
-      "last_alert_utc": "2026-12-13T19:35:23Z"
+      "heure_fin_paris": "21:05 CET"
     },
     "12": {
       "fenetre_heures": 12,
@@ -42,8 +40,7 @@
       "plage_zulu": "10:20 Z → 22:20 Z",
       "plage_paris": "11:20 → 23:20 CET",
       "heure_fin_zulu": "22:20 Z",
-      "heure_fin_paris": "23:20 CET",
-      "last_alert_utc": "2026-12-13T22:20:23Z"
+      "heure_fin_paris": "23:20 CET"
     },
     "24": {
       "fenetre_heures": 24,
@@ -56,8 +53,7 @@
       "plage_zulu": "13:20 Z → 13:20 Z",
       "plage_paris": "14:20 → 14:20 CET",
       "heure_fin_zulu": "13:20 Z",
-      "heure_fin_paris": "14:20 CET",
-      "last_alert_utc": "2026-12-14T13:20:23Z"
+      "heure_fin_paris": "14:20 CET"
     }
   }
 }
