@@ -1,7 +1,7 @@
 {
-  "derniere_maj_utc": "2026-12-14T07:20:23Z",
-  "derniere_maj_paris": "2026-12-14T08:20:23.418000+01:00",
-  "adherents_actuels": 201460,
+  "derniere_maj_utc": "2026-12-14T08:20:23Z",
+  "derniere_maj_paris": "2026-12-14T09:20:23.306000+01:00",
+  "adherents_actuels": 201680,
   "records": {
     "1": {
       "fenetre_heures": 1,
@@ -47,16 +47,16 @@
     },
     "24": {
       "fenetre_heures": 24,
-      "gain": 7357,
-      "debut_utc": "2026-12-13T07:20:23Z",
-      "fin_utc": "2026-12-14T07:20:23Z",
-      "debut_paris": "2026-12-13T08:20:23.418000+01:00",
-      "fin_paris": "2026-12-14T08:20:23.418000+01:00",
+      "gain": 7463,
+      "debut_utc": "2026-12-13T08:20:23Z",
+      "fin_utc": "2026-12-14T08:20:23Z",
+      "debut_paris": "2026-12-13T09:20:23.306000+01:00",
+      "fin_paris": "2026-12-14T09:20:23.306000+01:00",
       "date_fr": "14 déc. 2026",
-      "plage_zulu": "07:20 Z → 07:20 Z",
-      "plage_paris": "08:20 → 08:20 CET",
-      "heure_fin_zulu": "07:20 Z",
-      "heure_fin_paris": "08:20 CET",
+      "plage_zulu": "08:20 Z → 08:20 Z",
+      "plage_paris": "09:20 → 09:20 CET",
+      "heure_fin_zulu": "08:20 Z",
+      "heure_fin_paris": "09:20 CET",
       "last_alert_utc": "2026-12-14T06:50:23Z"
     }
   }
