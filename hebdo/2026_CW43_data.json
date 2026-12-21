@@ -2,57 +2,57 @@
   "periode": "2026_CW43",
   "debut": "2026-10-19",
   "fin": "2026-10-25",
-  "total_nouvelles_adhesions": 16052,
-  "moyenne_jour": 2293,
+  "total_nouvelles_adhesions": 16056,
+  "moyenne_jour": 2294,
   "pic": {
     "date": "2026-10-20",
     "delta": 3227
   },
-  "evolution_vs_semaine_prec_pct": -6.6,
-  "total_adherents_fin": 85626,
+  "evolution_vs_semaine_prec_pct": -6.59,
+  "total_adherents_fin": 85658,
   "croissance_semaine_pct": 23.07,
   "jours": [
     {
       "date": "2026-10-19",
       "jour_semaine": "Lun",
-      "adherents_total": 72375,
-      "nouvelles_adhesions": 2801
+      "adherents_total": 72404,
+      "nouvelles_adhesions": 2802
     },
     {
       "date": "2026-10-20",
       "jour_semaine": "Mar",
-      "adherents_total": 75602,
+      "adherents_total": 75631,
       "nouvelles_adhesions": 3227
     },
     {
       "date": "2026-10-21",
       "jour_semaine": "Mer",
-      "adherents_total": 77825,
+      "adherents_total": 77854,
       "nouvelles_adhesions": 2223
     },
     {
       "date": "2026-10-22",
       "jour_semaine": "Jeu",
-      "adherents_total": 80088,
-      "nouvelles_adhesions": 2263
+      "adherents_total": 80118,
+      "nouvelles_adhesions": 2264
     },
     {
       "date": "2026-10-23",
       "jour_semaine": "Ven",
-      "adherents_total": 81996,
+      "adherents_total": 82026,
       "nouvelles_adhesions": 1908
     },
     {
       "date": "2026-10-24",
       "jour_semaine": "Sam",
-      "adherents_total": 83694,
-      "nouvelles_adhesions": 1698
+      "adherents_total": 83725,
+      "nouvelles_adhesions": 1699
     },
     {
       "date": "2026-10-25",
       "jour_semaine": "Dim",
-      "adherents_total": 85626,
-      "nouvelles_adhesions": 1932
+      "adherents_total": 85658,
+      "nouvelles_adhesions": 1933
     }
   ]
 }
