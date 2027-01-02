@@ -1,0 +1,23 @@
+{
+  "periode": "2027_01",
+  "nb_jours_disponibles": 1,
+  "debut": "2027-01-01",
+  "fin": "2027-01-01",
+  "total_nouvelles_adhesions": 639,
+  "moyenne_jour": 639,
+  "pic": {
+    "date": "2027-01-01",
+    "delta": 639
+  },
+  "evolution_vs_mois_prec_pct": -98.79,
+  "total_adherents_fin": 218628,
+  "croissance_mois_pct": 0.29,
+  "jours": [
+    {
+      "date": "2027-01-01",
+      "jour_semaine": "Ven",
+      "adherents_total": 218628,
+      "nouvelles_adhesions": 639
+    }
+  ]
+}
